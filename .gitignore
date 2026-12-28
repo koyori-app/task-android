@@ -5,3 +5,6 @@ obj/
 
 # Local verification output (screenshots, logcat)
 verify/
+
+# Pulse の共有ライブラリ(scripts/build-pulse.ps1 が作る)
+Koyori/libs/

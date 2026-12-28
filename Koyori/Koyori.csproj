@@ -17,4 +17,6 @@
   <ItemGroup>
     <PackageReference Include="Xamarin.Google.Android.Material" Version="1.14.0.6" />
   </ItemGroup>
+  <!-- Pulse(Markdown の解釈)の共有ライブラリは libs/<ABI>/ に置く(scripts/build-pulse.ps1)。
+       そこにある .so は自動で APK に入る。無ければ本文は素の文字で出る -->
 </Project>

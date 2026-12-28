@@ -1,8 +1,86 @@
 <resources>
     <string name="app_name">Koyori</string>
-    <string name="projects">プロジェクト</string>
+    <string name="my_tasks">My Tasks</string>
+    <string name="open_menu">メニューを開く</string>
+    <string name="back">戻る</string>
     <string name="notifications">通知</string>
     <string name="account">アカウント</string>
-    <string name="filter_all">すべて</string>
     <string name="create_task">タスクを作成</string>
+    <string name="action_create">作成</string>
+    <string name="field_project">プロジェクト</string>
+    <string name="field_title">タイトル</string>
+    <string name="load_failed">読み込めませんでした</string>
+
+    <string name="tab_today">今日</string>
+    <string name="tab_week">今週</string>
+    <string name="tab_no_due_date">期限なし</string>
+    <string name="tab_overdue">期限超過</string>
+    <string name="tab_all">すべて</string>
+
+    <string name="task_count">%1$d件</string>
+    <string name="empty_today">今日が期限の\n未完了タスクはありません</string>
+    <string name="empty_week">今週が期限の\n未完了タスクはありません</string>
+    <string name="empty_overdue">期限を過ぎた\n未完了タスクはありません</string>
+    <string name="empty_no_due_date">期限のないタスクは\nありません</string>
+    <string name="empty_all">割り当てられたタスクは\n0件です</string>
+    <string name="empty_project">タスクはありません</string>
+    <string name="empty_project_filtered">該当するタスクは\nありません</string>
+
+    <string name="deadline_today">今日</string>
+    <string name="deadline_overdue">%1$d日超過</string>
+    <string name="deadline_in_days">%1$d日後</string>
+
+    <string name="priority_critical_fire">緊急</string>
+    <string name="priority_critical">重大</string>
+    <string name="priority_high">高</string>
+    <string name="priority_medium">中</string>
+    <string name="priority_low">低</string>
+    <string name="priority_trivial">些細</string>
+
+    <string name="property_status">ステータス</string>
+    <string name="property_priority">優先度</string>
+    <string name="property_assignees">担当</string>
+    <string name="property_deadline">期限</string>
+    <string name="property_labels">ラベル</string>
+    <string name="property_project">プロジェクト</string>
+    <string name="property_creator">作成者</string>
+    <string name="value_none">なし</string>
+    <string name="deadline_with_date">%1$s(%2$s)</string>
+
+    <string name="section_description">説明</string>
+    <string name="section_subtasks">サブタスク</string>
+    <string name="section_comments">コメント</string>
+    <string name="comment_hint">コメントを書く</string>
+    <string name="comment_send">コメントを投稿</string>
+
+    <string name="mention_outside">@(このプロジェクトの外の利用者)</string>
+    <string name="mention_gone">@(退会した利用者)</string>
+    <string name="mention_unknown">@(不明な利用者)</string>
+    <string name="image_placeholder">[画像: %1$s]</string>
+    <string name="video_placeholder">[動画: %1$s]</string>
+    <string name="audio_placeholder">[音声: %1$s]</string>
+
+    <string name="file_not_found">ファイルが見つかりません</string>
+    <string name="file_unavailable">このファイルを読み込めませんでした</string>
+    <string name="file_unsupported">この種類のファイルは、アプリの中では開けません</string>
+    <string name="file_office_pending">Office のファイルは、まだアプリの中では開けません</string>
+    <string name="pdf_page">%1$d / %2$d ページ</string>
+    <string name="audio_play">再生</string>
+    <string name="audio_pause">一時停止</string>
+    <string name="audio_position">再生位置</string>
+
+    <string name="alert_note">Note</string>
+    <string name="alert_tip">Tip</string>
+    <string name="alert_important">Important</string>
+    <string name="alert_warning">Warning</string>
+    <string name="alert_caution">Caution</string>
+
+    <string name="embed_youtube">YouTube</string>
+    <string name="embed_vimeo">Vimeo</string>
+    <string name="embed_x">X</string>
+    <string name="embed_figma">Figma</string>
+    <string name="embed_google_maps">Google マップ</string>
+    <string name="embed_spotify">Spotify</string>
+    <string name="embed_codepen">CodePen</string>
+    <string name="embed_other">埋め込み</string>
 </resources>
