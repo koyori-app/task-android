@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+
+# Local verification output (screenshots, logcat)
+verify/

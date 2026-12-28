@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Koyori</string>
+    <string name="projects">プロジェクト</string>
+    <string name="notifications">通知</string>
+    <string name="account">アカウント</string>
+    <string name="filter_all">すべて</string>
+    <string name="create_task">タスクを作成</string>
+</resources>

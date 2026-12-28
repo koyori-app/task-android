@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fallback palette for Android 11 and older, where Dynamic Color is unavailable.
+         Neutral, with an ink accent: the same idea as the Web tokens (koyori-app/ui). -->
+    <color name="k_background">#FFFFFF</color>
+    <color name="k_on_surface">#1B1C1F</color>
+    <color name="k_on_surface_variant">#5E6168</color>
+    <color name="k_surface_bright">#FFFFFF</color>
+    <color name="k_surface_dim">#E1E3E8</color>
+    <color name="k_surface_container_lowest">#FFFFFF</color>
+    <color name="k_surface_container_low">#F6F7F9</color>
+    <color name="k_surface_container">#F0F2F5</color>
+    <color name="k_surface_container_high">#E8EAEE</color>
+    <color name="k_surface_container_highest">#E1E3E8</color>
+    <color name="k_outline">#8A8D94</color>
+    <color name="k_outline_variant">#DADCE2</color>
+
+    <color name="k_primary">#1B1C1F</color>
+    <color name="k_on_primary">#FFFFFF</color>
+    <color name="k_primary_container">#E1E3E8</color>
+    <color name="k_on_primary_container">#1B1C1F</color>
+    <color name="k_secondary_container">#E1E3E8</color>
+    <color name="k_on_secondary_container">#1B1C1F</color>
+</resources>
