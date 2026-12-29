@@ -47,6 +47,7 @@ public sealed class DriveFileFragment : Fragment
 
         var content = view.FindViewById<FrameLayout>(Resource.Id.file_content)!;
         TaskViews.OnSystemBarInsets(view, insets => content.SetPadding(insets.Left, 0, insets.Right, insets.Bottom));
+        content.LayoutChange += (_, _) => CentreOnScreen(content);
 
         var file = await Store.GetDriveFileAsync(fileId);
         if (View is null) return;
@@ -84,6 +85,19 @@ public sealed class DriveFileFragment : Fragment
             case DriveFileKind.Pdf: ShowPdf(context, content, path); break;
             case DriveFileKind.Audio: ShowAudio(content, path); break;
             case DriveFileKind.Video: ShowVideo(context, content, path); break;
+        }
+    }
+
+    /// 中央に置く部品(再生の操作、文言、読み込み中)を、上のバーを除いた領域ではなく画面の中央に寄せる。
+    /// そのままだと上のバーの分だけ下がって見える
+    static void CentreOnScreen(FrameLayout content)
+    {
+        var lift = -(content.Top - content.PaddingBottom) / 2f;
+        for (var i = 0; i < content.ChildCount; i++)
+        {
+            var child = content.GetChildAt(i)!;
+            if (child.LayoutParameters is FrameLayout.LayoutParams { Gravity: GravityFlags.Center, Height: not ViewGroup.LayoutParams.MatchParent })
+                child.TranslationY = lift;
         }
     }
 
